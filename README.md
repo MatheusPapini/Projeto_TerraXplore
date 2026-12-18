@@ -11,5 +11,3 @@ O TerraXplore é uma plataforma educativa, que tem como foco explicar e ensinar 
 - Participação nas entregas incrementais do projeto.
 - Utilização da metodologia Kanban.
 - Colaboração na implementação de funcionalidades.
-
-🔗 Repositório: *https://terraxplore.vercel.app/index.html*
